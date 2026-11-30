@@ -32,6 +32,5 @@ jobs:
       with:
           username: ${{ vars.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
-      with:
           push: true
           tags: trinabiswas/practice:latest
